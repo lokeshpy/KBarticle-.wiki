@@ -1,3 +1,5 @@
 Google Cloud Quick Links:
 
 https://cloud.google.com/about/locations/#regions-tab[GCP Products available by region]
+
+https://cloud.google.com/compute/docs/regions-zones/[GCP Regions and Zones]
